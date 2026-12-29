@@ -32,8 +32,8 @@
           ],
           "quarters": {
             "from": "2017-12",
-            "to": "2026-06",
-            "count": 35
+            "to": "2026-09",
+            "count": 36
           },
           "ncua_name": "TOTAL ASSETS",
           "ncua_description": "TOTAL ASSETS",
@@ -48,7 +48,7 @@
             },
             {
               "from": "2019-03",
-              "to": "2026-06",
+              "to": "2026-09",
               "text": "TOTAL ASSETS | TOTAL ASSETS"
             }
           ],
@@ -76,8 +76,8 @@
           ],
           "quarters": {
             "from": "2017-12",
-            "to": "2026-06",
-            "count": 35
+            "to": "2026-09",
+            "count": 36
           },
           "ncua_name": "Total amount of Loans and Leases",
           "ncua_description": "Total amount of Loans and Leases",
@@ -94,8 +94,8 @@
           ],
           "quarters": {
             "from": "2017-12",
-            "to": "2026-06",
-            "count": 35
+            "to": "2026-09",
+            "count": 36
           },
           "ncua_name": "Total Amount of Loans & Leases on Loan Schedule",
           "ncua_description": "Total Amount of Loans & Leases on Loan Schedule",
@@ -132,8 +132,8 @@
           ],
           "quarters": {
             "from": "2017-12",
-            "to": "2026-06",
-            "count": 35
+            "to": "2026-09",
+            "count": 36
           },
           "ncua_name": "Net Worth Ratio",
           "ncua_description": "Net Worth divided by Total Assets",
@@ -150,8 +150,8 @@
           ],
           "quarters": {
             "from": "2017-12",
-            "to": "2026-06",
-            "count": 35
+            "to": "2026-09",
+            "count": 36
           },
           "ncua_name": "Total Net Worth",
           "ncua_description": "Sum of Undivided Earnings, Regular Reserves, Appropriation for Non-Conforming Investments, Other Reserves, Uninsured Secondary Capital, Net Income.",
@@ -168,8 +168,8 @@
           ],
           "quarters": {
             "from": "2017-12",
-            "to": "2026-06",
-            "count": 35
+            "to": "2026-09",
+            "count": 36
           },
           "ncua_name": "Average of Daily Assets over the calendar quarter",
           "ncua_description": "Average Daily Assets over the calendar quarter",
@@ -186,8 +186,8 @@
           ],
           "quarters": {
             "from": "2017-12",
-            "to": "2026-06",
-            "count": 35
+            "to": "2026-09",
+            "count": 36
           },
           "ncua_name": "Average of the three month-end balances over the calendar quarter",
           "ncua_description": "Average of the three month end balances over the calendar quarter",
@@ -204,8 +204,8 @@
           ],
           "quarters": {
             "from": "2017-12",
-            "to": "2026-06",
-            "count": 35
+            "to": "2026-09",
+            "count": 36
           },
           "ncua_name": "The average of the current and three preceding quarter-end balances",
           "ncua_description": "Average of previous four quarter-end balances",
@@ -222,8 +222,8 @@
           ],
           "quarters": {
             "from": "2020-06",
-            "to": "2026-06",
-            "count": 25
+            "to": "2026-09",
+            "count": 26
           },
           "ncua_name": "Total Assets excluding SBA PPP loans pledged as collateral to the FRB PPP Liquidity Facility",
           "ncua_description": "Total Assets excluding SBA PPP loans pledged as collateral to the FRB PPP Liquidity Facility",
@@ -240,8 +240,8 @@
           ],
           "quarters": {
             "from": "2020-06",
-            "to": "2026-06",
-            "count": 25
+            "to": "2026-09",
+            "count": 26
           },
           "ncua_name": "Small Business Administration Paycheck Protection Program loans",
           "ncua_description": "Small Business Administration Paycheck Protection Program loans pledged as collateral to the Federal Reserve Bank PPP Liquidity Facility",
@@ -258,8 +258,8 @@
           ],
           "quarters": {
             "from": "2023-03",
-            "to": "2026-06",
-            "count": 14
+            "to": "2026-09",
+            "count": 15
           },
           "ncua_name": "CECL Transition Provision (as determined under 702.703(c))",
           "ncua_description": "CECL Transition Provision (as determined under 702.703(c))",
@@ -297,8 +297,8 @@
           ],
           "quarters": {
             "from": "2017-12",
-            "to": "2026-06",
-            "count": 35
+            "to": "2026-09",
+            "count": 36
           },
           "ncua_name": "Total Amount of Delinquent Loans & Leases (Two or more months)",
           "ncua_description": "Report the dollar amount of delinquent loans by categories.",
@@ -335,8 +335,8 @@
           ],
           "quarters": {
             "from": "2017-12",
-            "to": "2026-06",
-            "count": 35
+            "to": "2026-09",
+            "count": 36
           },
           "ncua_name": "Total Amount of All Loans Charged Off Year-to-Date",
           "ncua_description": "Report the dollar amount of loans charged off year-to-date.",
@@ -352,8 +352,8 @@
           ],
           "quarters": {
             "from": "2017-12",
-            "to": "2026-06",
-            "count": 35
+            "to": "2026-09",
+            "count": 36
           },
           "ncua_name": "Total Amount of All Year-to-Date Recoveries on Charged-Off Loans",
           "ncua_description": "Report the dollar amount of loan recoveries made year-to-date.",
@@ -390,8 +390,8 @@
           ],
           "quarters": {
             "from": "2017-12",
-            "to": "2026-06",
-            "count": 35
+            "to": "2026-09",
+            "count": 36
           },
           "ncua_name": "Outstanding balance of all member and non-member commercial loans",
           "ncua_description": "Outstanding balance of all member and non-member commercial loans",
@@ -428,8 +428,8 @@
           ],
           "quarters": {
             "from": "2022-03",
-            "to": "2026-06",
-            "count": 18
+            "to": "2026-09",
+            "count": 19
           },
           "ncua_name": "Amount of real estate loans included in Accounts 718A3 and 718A4 above that contractually refinance, reprice, or mature within the next 5 years.",
           "ncua_description": "Amount of real estate loans included in Accounts 718A3 and 718A4 above that contractually refinance, reprice, or mature within the next 5 years.",
@@ -446,8 +446,8 @@
           ],
           "quarters": {
             "from": "2017-12",
-            "to": "2026-06",
-            "count": 35
+            "to": "2026-09",
+            "count": 36
           },
           "ncua_name": "Total Outstanding Balance of real estate secured member commercial loans",
           "ncua_description": "Total Outstanding Balance of real estate secured member commercial loans",
@@ -463,8 +463,8 @@
           ],
           "quarters": {
             "from": "2017-12",
-            "to": "2026-06",
-            "count": 35
+            "to": "2026-09",
+            "count": 36
           },
           "ncua_name": "Total Outstanding Balance of real estate secured nonmember commercial loans",
           "ncua_description": "Total Outstanding Balance of real estate secured nonmember commercial loans",
@@ -480,8 +480,8 @@
           ],
           "quarters": {
             "from": "2017-12",
-            "to": "2026-06",
-            "count": 35
+            "to": "2026-09",
+            "count": 36
           },
           "ncua_name": "Amount of Commercial Loans/Lines of Credit Real Estate Secured",
           "ncua_description": "Amount of Commercial Loans/Lines of Credit Real Estate Secured",
@@ -523,8 +523,8 @@
           ],
           "quarters": {
             "from": "2022-03",
-            "to": "2026-06",
-            "count": 18
+            "to": "2026-09",
+            "count": 19
           },
           "ncua_name": "Real Estate Loans reported in Account RL0047 that contractually refinance, reprice or mature within the next 5 years",
           "ncua_description": "Real Estate Loans reported in Account RL0047 that contractually refinance, reprice or mature within the next 5 years",
@@ -541,8 +541,8 @@
           ],
           "quarters": {
             "from": "2022-03",
-            "to": "2026-06",
-            "count": 18
+            "to": "2026-09",
+            "count": 19
           },
           "ncua_name": "Total 1- to 4-Family Residential Property and All Other Consumer Real Estate Loans/Lines of Credit - Amount of Loans Outstanding",
           "ncua_description": "Total 1- to 4-Family Residential Property and All Other Consumer Real Estate Loans/Lines of Credit - Amount of Loans Outstanding",
@@ -577,8 +577,8 @@
           ],
           "quarters": {
             "from": "2017-12",
-            "to": "2026-06",
-            "count": 35
+            "to": "2026-09",
+            "count": 36
           },
           "ncua_name": "Outstanding Balance of Commercial Other Government Guaranteed Loans",
           "ncua_description": "Outstanding Balance of Commercial Other Government Guaranteed Loans",
@@ -593,7 +593,7 @@
             },
             {
               "from": "2019-03",
-              "to": "2026-06",
+              "to": "2026-09",
               "text": "Outstanding Balance of Commercial Other Government Guaranteed Loans | Outstanding Balance of Commercial Other Government Guaranteed Loans"
             }
           ],
@@ -607,8 +607,8 @@
           ],
           "quarters": {
             "from": "2017-12",
-            "to": "2026-06",
-            "count": 35
+            "to": "2026-09",
+            "count": 36
           },
           "ncua_name": "Guaranteed Portion of Commercial Other Government Guaranteed Loans",
           "ncua_description": "Guaranteed Portion of Commercial Other Government Guaranteed Loans",
@@ -623,7 +623,7 @@
             },
             {
               "from": "2019-03",
-              "to": "2026-06",
+              "to": "2026-09",
               "text": "Guaranteed Portion of Commercial Other Government Guaranteed Loans | Guaranteed Portion of Commercial Other Government Guaranteed Loans"
             }
           ],
@@ -658,8 +658,8 @@
           ],
           "quarters": {
             "from": "2017-12",
-            "to": "2026-06",
-            "count": 35
+            "to": "2026-09",
+            "count": 36
           },
           "ncua_name": "Outstanding Balance of Commercial Small Business Administration Loans",
           "ncua_description": "Outstanding Balance of Commercial Small Business Administration Loans",
@@ -674,7 +674,7 @@
             },
             {
               "from": "2019-03",
-              "to": "2026-06",
+              "to": "2026-09",
               "text": "Outstanding Balance of Commercial Small Business Administration Loans | Outstanding Balance of Commercial Small Business Administration Loans"
             }
           ],
@@ -688,8 +688,8 @@
           ],
           "quarters": {
             "from": "2017-12",
-            "to": "2026-06",
-            "count": 35
+            "to": "2026-09",
+            "count": 36
           },
           "ncua_name": "Guaranteed Portion of Commercial Small Business Administration Loans",
           "ncua_description": "Guaranteed Portion of Commercial Small Business Administration Loans",
@@ -704,7 +704,7 @@
             },
             {
               "from": "2019-03",
-              "to": "2026-06",
+              "to": "2026-09",
               "text": "Guaranteed Portion of Commercial Small Business Administration Loans | Guaranteed Portion of Commercial Small Business Administration Loans"
             }
           ]
@@ -738,8 +738,8 @@
           ],
           "quarters": {
             "from": "2017-12",
-            "to": "2026-06",
-            "count": 35
+            "to": "2026-09",
+            "count": 36
           },
           "ncua_name": "Number of current members (not number of accounts)",
           "ncua_description": "Report the number of credit union members. Report the actual number of members, not the number of accounts.",
@@ -769,8 +769,8 @@
           ],
           "quarters": {
             "from": "2017-12",
-            "to": "2026-06",
-            "count": 35
+            "to": "2026-09",
+            "count": 36
           },
           "ncua_name": "Interest Rate of Unsecured Credit Card Loans",
           "ncua_description": "Rate of Unsecured Credit Card Loans amount.",
@@ -803,8 +803,8 @@
           ],
           "quarters": {
             "from": "2017-12",
-            "to": "2026-06",
-            "count": 35
+            "to": "2026-09",
+            "count": 36
           },
           "ncua_name": "Interest Rate of New Vehicle Loans",
           "ncua_description": "Rate of New Vehicle Loans amount.",
@@ -836,8 +836,8 @@
           ],
           "quarters": {
             "from": "2017-12",
-            "to": "2026-06",
-            "count": 35
+            "to": "2026-09",
+            "count": 36
           },
           "ncua_name": "Interest Rate of Used Vehicle Loans",
           "ncua_description": "Rate of Used Vehicle Loans amount.",
@@ -869,8 +869,8 @@
           ],
           "quarters": {
             "from": "2017-12",
-            "to": "2026-06",
-            "count": 35
+            "to": "2026-09",
+            "count": 36
           },
           "ncua_name": "Interest Rate of Total Loans/Lines of Credit Secured by 1st Lien 1-4 Family Residential Properties",
           "ncua_description": "Interest Rate of Total Loans/Lines of Credit Secured by 1st Lien 1-4 Family Residential Properties",
@@ -903,8 +903,8 @@
           ],
           "quarters": {
             "from": "2017-12",
-            "to": "2026-06",
-            "count": 35
+            "to": "2026-09",
+            "count": 36
           },
           "ncua_name": "Interest Rate of All Other Unsecured Loans/Lines of Credit",
           "ncua_description": "Rate of All Other Unsecured Loans (other than credit cards) amount.",
@@ -936,8 +936,8 @@
           ],
           "quarters": {
             "from": "2017-12",
-            "to": "2026-06",
-            "count": 35
+            "to": "2026-09",
+            "count": 36
           },
           "ncua_name": "No Cost Share Drafts",
           "ncua_description": "No Cost Share Drafts",
@@ -969,8 +969,8 @@
           ],
           "quarters": {
             "from": "2017-12",
-            "to": "2026-06",
-            "count": 35
+            "to": "2026-09",
+            "count": 36
           },
           "ncua_name": "Bilingual Services",
           "ncua_description": "Bilingual Services",
@@ -1002,8 +1002,8 @@
           ],
           "quarters": {
             "from": "2017-12",
-            "to": "2026-06",
-            "count": 35
+            "to": "2026-09",
+            "count": 36
           },
           "ncua_name": "Credit Builder",
           "ncua_description": "Credit Builder",
@@ -1035,8 +1035,8 @@
           ],
           "quarters": {
             "from": "2017-12",
-            "to": "2026-06",
-            "count": 35
+            "to": "2026-09",
+            "count": 36
           },
           "ncua_name": "Payday Alternative Loans (PAL loans) (FCU Only)",
           "ncua_description": "Payday Alternative Loans (PALs I) (FCU Only)",
@@ -1051,7 +1051,7 @@
             },
             {
               "from": "2020-03",
-              "to": "2026-06",
+              "to": "2026-09",
               "text": "Payday Alternative Loans (PAL loans) (FCU Only) | Payday Alternative Loans (PALs I) (FCU Only)"
             }
           ]
@@ -1064,8 +1064,8 @@
           ],
           "quarters": {
             "from": "2021-12",
-            "to": "2026-06",
-            "count": 19
+            "to": "2026-09",
+            "count": 20
           },
           "ncua_name": "PALs II (FCU Only)",
           "ncua_description": "PALs II (FCU Only)",
@@ -1098,8 +1098,8 @@
           ],
           "quarters": {
             "from": "2023-12",
-            "to": "2026-06",
-            "count": 11
+            "to": "2026-09",
+            "count": 12
           },
           "ncua_name": "Does the CU offer an ATM Network that is surcharge free?",
           "ncua_description": "Does the CU offer an ATM Network that is surcharge free?",
@@ -1125,8 +1125,8 @@
       ],
       "quarters": {
         "from": "2017-12",
-        "to": "2026-06",
-        "count": 35
+        "to": "2026-09",
+        "count": 36
       },
       "ncua_name": "Amount of Real Estate Loans Outstanding that will contractually refinance, reprice or mature within the next 5 years and that are not reported in Sect 4, line 1.f. or 2.f.",
       "ncua_description": "Amount of Real Estate Loans Outstanding that will contractually refinance, reprice or mature within the next 5 years and that are not reported in Sect 4, line 1.f. or 2.f.",

@@ -427,87 +427,94 @@
   "detail": "net_worth_ratio 8.12 to 11.55 in a quarter (limit 3 points)"
  },
  {
-  "quarter": "2026-06",
+  "quarter": "2026-09",
   "cu_number": "4805",
   "name": "NORTHERN NEW MEXICO SCHOOL EMPLOYEE",
   "check": "zero reset",
-  "detail": "ACCT_RL0050 is 0 with ACCT_RL0047 at 4,912,557"
+  "detail": "ACCT_RL0050 is 0 with ACCT_RL0047 at 4,898,569"
  },
  {
-  "quarter": "2026-06",
+  "quarter": "2026-09",
   "cu_number": "5851",
   "name": "SUNWARD",
   "check": "zero reset",
-  "detail": "ACCT_CM0099 is 0 with ACCT_718A3 + ACCT_718A4 at 790,934,171"
+  "detail": "ACCT_CM0099 is 0 with ACCT_718A3 + ACCT_718A4 at 819,172,876"
  },
  {
-  "quarter": "2026-06",
+  "quarter": "2026-09",
   "cu_number": "8299",
   "name": "ESTACADO",
   "check": "zero reset",
-  "detail": "ACCT_RL0050 is 0 with ACCT_RL0047 at 1,674,303"
+  "detail": "ACCT_RL0050 is 0 with ACCT_RL0047 at 1,777,317"
  },
  {
-  "quarter": "2026-06",
+  "quarter": "2026-09",
   "cu_number": "8475",
   "name": "OTERO",
   "check": "zero reset",
-  "detail": "ACCT_CM0099 is 0 with ACCT_718A3 + ACCT_718A4 at 5,805,050"
+  "detail": "ACCT_CM0099 is 0 with ACCT_718A3 + ACCT_718A4 at 8,247,696"
  },
  {
-  "quarter": "2026-06",
+  "quarter": "2026-09",
   "cu_number": "9370",
   "name": "EVERYONE'S",
   "check": "zero reset",
-  "detail": "ACCT_CM0099 is 0 with ACCT_718A3 + ACCT_718A4 at 4,218,732"
+  "detail": "ACCT_CM0099 is 0 with ACCT_718A3 + ACCT_718A4 at 4,114,914"
  },
  {
-  "quarter": "2026-06",
+  "quarter": "2026-09",
   "cu_number": "19567",
   "name": "THE FLORIST",
   "check": "zero reset",
-  "detail": "ACCT_RL0050 is 0 with ACCT_RL0047 at 1,161,196"
+  "detail": "ACCT_RL0050 is 0 with ACCT_RL0047 at 1,096,763"
  },
  {
-  "quarter": "2026-06",
+  "quarter": "2026-09",
   "cu_number": "61165",
   "name": "LOS ALAMOS SCHOOLS",
   "check": "zero reset",
-  "detail": "ACCT_RL0050 is 0 with ACCT_RL0047 at 9,203,744"
+  "detail": "ACCT_RL0050 is 0 with ACCT_RL0047 at 8,873,240"
  },
  {
-  "quarter": "2026-06",
+  "quarter": "2026-09",
   "cu_number": "62637",
   "name": "JEMEZ VALLEY",
   "check": "zero reset",
-  "detail": "ACCT_RL0050 is 0 with ACCT_RL0047 at 5,377,561"
+  "detail": "ACCT_RL0050 is 0 with ACCT_RL0047 at 5,490,113"
  },
  {
-  "quarter": "2026-06",
+  "quarter": "2026-09",
   "cu_number": "62783",
   "name": "ARTESIA",
   "check": "zero reset",
-  "detail": "ACCT_RL0050 is 0 with ACCT_RL0047 at 36,520,418"
+  "detail": "ACCT_RL0050 is 0 with ACCT_RL0047 at 36,228,692"
  },
  {
-  "quarter": "2026-06",
+  "quarter": "2026-09",
   "cu_number": "64759",
   "name": "DEL NORTE",
   "check": "zero reset",
-  "detail": "ACCT_CM0099 is 0 with ACCT_718A3 + ACCT_718A4 at 16,692,157"
+  "detail": "ACCT_CM0099 is 0 with ACCT_718A3 + ACCT_718A4 at 16,652,188"
  },
  {
-  "quarter": "2026-06",
+  "quarter": "2026-09",
   "cu_number": "66097",
   "name": "CUBA",
   "check": "zero reset",
-  "detail": "ACCT_RL0050 is 0 with ACCT_RL0047 at 2,935,166"
+  "detail": "ACCT_RL0050 is 0 with ACCT_RL0047 at 2,885,610"
  },
  {
-  "quarter": "2026-06",
+  "quarter": "2026-09",
+  "cu_number": "66149",
+  "name": "GUADALUPE",
+  "check": "zero reset",
+  "detail": "ACCT_RL0050 is 0 with ACCT_RL0047 at 83,130,168"
+ },
+ {
+  "quarter": "2026-09",
   "cu_number": "68244",
   "name": "FIRST FINANCIAL",
   "check": "zero reset",
-  "detail": "ACCT_CM0099 is 0 with ACCT_718A3 + ACCT_718A4 at 36,230,695"
+  "detail": "ACCT_CM0099 is 0 with ACCT_718A3 + ACCT_718A4 at 36,297,811"
  }
 ]

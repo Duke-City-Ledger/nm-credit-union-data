@@ -1,6 +1,6 @@
 {
   "from": "2017-12",
-  "to": "2026-06",
+  "to": "2026-09",
   "accounts": {
     "ACCT_010": {
       "quarters": [
@@ -38,7 +38,8 @@
         "2025-09",
         "2025-12",
         "2026-03",
-        "2026-06"
+        "2026-06",
+        "2026-09"
       ],
       "tables": {
         "fs220.txt": [
@@ -78,7 +79,8 @@
           "2025-09",
           "2025-12",
           "2026-03",
-          "2026-06"
+          "2026-06",
+          "2026-09"
         ]
       },
       "descriptions": [
@@ -92,7 +94,7 @@
         {
           "text": "TOTAL ASSETS | TOTAL ASSETS",
           "from": "2019-03",
-          "to": "2026-06",
+          "to": "2026-09",
           "inDictionary": true,
           "inData": true
         }
@@ -134,7 +136,8 @@
         "2025-09",
         "2025-12",
         "2026-03",
-        "2026-06"
+        "2026-06",
+        "2026-09"
       ],
       "tables": {
         "fs220.txt": [
@@ -174,14 +177,15 @@
           "2025-09",
           "2025-12",
           "2026-03",
-          "2026-06"
+          "2026-06",
+          "2026-09"
         ]
       },
       "descriptions": [
         {
           "text": "Total amount of Loans and Leases | Total amount of Loans and Leases",
           "from": "2017-12",
-          "to": "2026-06",
+          "to": "2026-09",
           "inDictionary": true,
           "inData": true
         }
@@ -223,7 +227,8 @@
         "2025-09",
         "2025-12",
         "2026-03",
-        "2026-06"
+        "2026-06",
+        "2026-09"
       ],
       "tables": {
         "fs220L.txt": [
@@ -263,14 +268,15 @@
           "2025-09",
           "2025-12",
           "2026-03",
-          "2026-06"
+          "2026-06",
+          "2026-09"
         ]
       },
       "descriptions": [
         {
           "text": "Total Amount of Loans & Leases on Loan Schedule | Total Amount of Loans & Leases on Loan Schedule",
           "from": "2017-12",
-          "to": "2026-06",
+          "to": "2026-09",
           "inDictionary": true,
           "inData": true
         }
@@ -312,7 +318,8 @@
         "2025-09",
         "2025-12",
         "2026-03",
-        "2026-06"
+        "2026-06",
+        "2026-09"
       ],
       "tables": {
         "fs220A.txt": [
@@ -352,14 +359,15 @@
           "2025-09",
           "2025-12",
           "2026-03",
-          "2026-06"
+          "2026-06",
+          "2026-09"
         ]
       },
       "descriptions": [
         {
           "text": "Net Worth Ratio | Net Worth divided by Total Assets",
           "from": "2017-12",
-          "to": "2026-06",
+          "to": "2026-09",
           "inDictionary": true,
           "inData": true
         }
@@ -401,7 +409,8 @@
         "2025-09",
         "2025-12",
         "2026-03",
-        "2026-06"
+        "2026-06",
+        "2026-09"
       ],
       "tables": {
         "fs220A.txt": [
@@ -441,14 +450,15 @@
           "2025-09",
           "2025-12",
           "2026-03",
-          "2026-06"
+          "2026-06",
+          "2026-09"
         ]
       },
       "descriptions": [
         {
           "text": "Total Net Worth | Sum of Undivided Earnings, Regular Reserves, Appropriation for Non-Conforming Investments, Other Reserves, Uninsured Secondary Capital, Net Income.",
           "from": "2017-12",
-          "to": "2026-06",
+          "to": "2026-09",
           "inDictionary": true,
           "inData": true
         }
@@ -490,7 +500,8 @@
         "2025-09",
         "2025-12",
         "2026-03",
-        "2026-06"
+        "2026-06",
+        "2026-09"
       ],
       "tables": {
         "fs220A.txt": [
@@ -530,14 +541,15 @@
           "2025-09",
           "2025-12",
           "2026-03",
-          "2026-06"
+          "2026-06",
+          "2026-09"
         ]
       },
       "descriptions": [
         {
           "text": "Average of Daily Assets over the calendar quarter | Average Daily Assets over the calendar quarter",
           "from": "2017-12",
-          "to": "2026-06",
+          "to": "2026-09",
           "inDictionary": true,
           "inData": true
         }
@@ -579,7 +591,8 @@
         "2025-09",
         "2025-12",
         "2026-03",
-        "2026-06"
+        "2026-06",
+        "2026-09"
       ],
       "tables": {
         "fs220A.txt": [
@@ -619,14 +632,15 @@
           "2025-09",
           "2025-12",
           "2026-03",
-          "2026-06"
+          "2026-06",
+          "2026-09"
         ]
       },
       "descriptions": [
         {
           "text": "Average of the three month-end balances over the calendar quarter | Average of the three month end balances over the calendar quarter",
           "from": "2017-12",
-          "to": "2026-06",
+          "to": "2026-09",
           "inDictionary": true,
           "inData": true
         }
@@ -668,7 +682,8 @@
         "2025-09",
         "2025-12",
         "2026-03",
-        "2026-06"
+        "2026-06",
+        "2026-09"
       ],
       "tables": {
         "fs220A.txt": [
@@ -708,14 +723,15 @@
           "2025-09",
           "2025-12",
           "2026-03",
-          "2026-06"
+          "2026-06",
+          "2026-09"
         ]
       },
       "descriptions": [
         {
           "text": "The average of the current and three preceding quarter-end balances | Average of previous four quarter-end balances",
           "from": "2017-12",
-          "to": "2026-06",
+          "to": "2026-09",
           "inDictionary": true,
           "inData": true
         }
@@ -747,7 +763,8 @@
         "2025-09",
         "2025-12",
         "2026-03",
-        "2026-06"
+        "2026-06",
+        "2026-09"
       ],
       "tables": {
         "FS220N.txt": [
@@ -775,14 +792,15 @@
           "2025-09",
           "2025-12",
           "2026-03",
-          "2026-06"
+          "2026-06",
+          "2026-09"
         ]
       },
       "descriptions": [
         {
           "text": "Total Assets excluding SBA PPP loans pledged as collateral to the FRB PPP Liquidity Facility | Total Assets excluding SBA PPP loans pledged as collateral to the FRB PPP Liquidity Facility",
           "from": "2020-06",
-          "to": "2026-06",
+          "to": "2026-09",
           "inDictionary": true,
           "inData": true
         }
@@ -814,7 +832,8 @@
         "2025-09",
         "2025-12",
         "2026-03",
-        "2026-06"
+        "2026-06",
+        "2026-09"
       ],
       "tables": {
         "FS220N.txt": [
@@ -842,14 +861,15 @@
           "2025-09",
           "2025-12",
           "2026-03",
-          "2026-06"
+          "2026-06",
+          "2026-09"
         ]
       },
       "descriptions": [
         {
           "text": "Small Business Administration Paycheck Protection Program loans | Small Business Administration Paycheck Protection Program loans pledged as collateral to the Federal Reserve Bank PPP Liquidity Facility",
           "from": "2020-06",
-          "to": "2026-06",
+          "to": "2026-09",
           "inDictionary": true,
           "inData": true
         }
@@ -870,7 +890,8 @@
         "2025-09",
         "2025-12",
         "2026-03",
-        "2026-06"
+        "2026-06",
+        "2026-09"
       ],
       "tables": {
         "FS220R.txt": [
@@ -887,14 +908,15 @@
           "2025-09",
           "2025-12",
           "2026-03",
-          "2026-06"
+          "2026-06",
+          "2026-09"
         ]
       },
       "descriptions": [
         {
           "text": "CECL Transition Provision (as determined under 702.703(c)) | CECL Transition Provision (as determined under 702.703(c))",
           "from": "2023-03",
-          "to": "2026-06",
+          "to": "2026-09",
           "inDictionary": true,
           "inData": true
         }
@@ -936,7 +958,8 @@
         "2025-09",
         "2025-12",
         "2026-03",
-        "2026-06"
+        "2026-06",
+        "2026-09"
       ],
       "tables": {
         "fs220.txt": [
@@ -976,14 +999,15 @@
           "2025-09",
           "2025-12",
           "2026-03",
-          "2026-06"
+          "2026-06",
+          "2026-09"
         ]
       },
       "descriptions": [
         {
           "text": "Total Amount of Delinquent Loans & Leases (Two or more months) | Report the dollar amount of delinquent loans by categories.",
           "from": "2017-12",
-          "to": "2026-06",
+          "to": "2026-09",
           "inDictionary": true,
           "inData": true
         }
@@ -1025,7 +1049,8 @@
         "2025-09",
         "2025-12",
         "2026-03",
-        "2026-06"
+        "2026-06",
+        "2026-09"
       ],
       "tables": {
         "fs220.txt": [
@@ -1065,14 +1090,15 @@
           "2025-09",
           "2025-12",
           "2026-03",
-          "2026-06"
+          "2026-06",
+          "2026-09"
         ]
       },
       "descriptions": [
         {
           "text": "Total Amount of All Loans Charged Off Year-to-Date | Report the dollar amount of loans charged off year-to-date.",
           "from": "2017-12",
-          "to": "2026-06",
+          "to": "2026-09",
           "inDictionary": true,
           "inData": true
         }
@@ -1114,7 +1140,8 @@
         "2025-09",
         "2025-12",
         "2026-03",
-        "2026-06"
+        "2026-06",
+        "2026-09"
       ],
       "tables": {
         "fs220.txt": [
@@ -1154,14 +1181,15 @@
           "2025-09",
           "2025-12",
           "2026-03",
-          "2026-06"
+          "2026-06",
+          "2026-09"
         ]
       },
       "descriptions": [
         {
           "text": "Total Amount of All Year-to-Date Recoveries on Charged-Off Loans | Report the dollar amount of loan recoveries made year-to-date.",
           "from": "2017-12",
-          "to": "2026-06",
+          "to": "2026-09",
           "inDictionary": true,
           "inData": true
         }
@@ -1203,7 +1231,8 @@
         "2025-09",
         "2025-12",
         "2026-03",
-        "2026-06"
+        "2026-06",
+        "2026-09"
       ],
       "tables": {
         "fs220L.txt": [
@@ -1243,14 +1272,15 @@
           "2025-09",
           "2025-12",
           "2026-03",
-          "2026-06"
+          "2026-06",
+          "2026-09"
         ]
       },
       "descriptions": [
         {
           "text": "Outstanding balance of all member and non-member commercial loans | Outstanding balance of all member and non-member commercial loans",
           "from": "2017-12",
-          "to": "2026-06",
+          "to": "2026-09",
           "inDictionary": true,
           "inData": true
         }
@@ -1275,7 +1305,8 @@
         "2025-09",
         "2025-12",
         "2026-03",
-        "2026-06"
+        "2026-06",
+        "2026-09"
       ],
       "tables": {
         "FS220P.txt": [
@@ -1296,14 +1327,15 @@
           "2025-09",
           "2025-12",
           "2026-03",
-          "2026-06"
+          "2026-06",
+          "2026-09"
         ]
       },
       "descriptions": [
         {
           "text": "Amount of real estate loans included in Accounts 718A3 and 718A4 above that contractually refinance, reprice, or mature within the next 5 years. | Amount of real estate loans included in Accounts 718A3 and 718A4 above that contractually refinance, reprice, or mature within the next 5 years.",
           "from": "2022-03",
-          "to": "2026-06",
+          "to": "2026-09",
           "inDictionary": true,
           "inData": true
         }
@@ -1345,7 +1377,8 @@
         "2025-09",
         "2025-12",
         "2026-03",
-        "2026-06"
+        "2026-06",
+        "2026-09"
       ],
       "tables": {
         "fs220L.txt": [
@@ -1385,14 +1418,15 @@
           "2025-09",
           "2025-12",
           "2026-03",
-          "2026-06"
+          "2026-06",
+          "2026-09"
         ]
       },
       "descriptions": [
         {
           "text": "Total Outstanding Balance of real estate secured member commercial loans | Total Outstanding Balance of real estate secured member commercial loans",
           "from": "2017-12",
-          "to": "2026-06",
+          "to": "2026-09",
           "inDictionary": true,
           "inData": true
         }
@@ -1434,7 +1468,8 @@
         "2025-09",
         "2025-12",
         "2026-03",
-        "2026-06"
+        "2026-06",
+        "2026-09"
       ],
       "tables": {
         "fs220L.txt": [
@@ -1474,14 +1509,15 @@
           "2025-09",
           "2025-12",
           "2026-03",
-          "2026-06"
+          "2026-06",
+          "2026-09"
         ]
       },
       "descriptions": [
         {
           "text": "Total Outstanding Balance of real estate secured nonmember commercial loans | Total Outstanding Balance of real estate secured nonmember commercial loans",
           "from": "2017-12",
-          "to": "2026-06",
+          "to": "2026-09",
           "inDictionary": true,
           "inData": true
         }
@@ -1523,7 +1559,8 @@
         "2025-09",
         "2025-12",
         "2026-03",
-        "2026-06"
+        "2026-06",
+        "2026-09"
       ],
       "tables": {
         "fs220L.txt": [
@@ -1563,14 +1600,15 @@
           "2025-09",
           "2025-12",
           "2026-03",
-          "2026-06"
+          "2026-06",
+          "2026-09"
         ]
       },
       "descriptions": [
         {
           "text": "Amount of Commercial Loans/Lines of Credit Real Estate Secured | Amount of Commercial Loans/Lines of Credit Real Estate Secured",
           "from": "2017-12",
-          "to": "2026-06",
+          "to": "2026-09",
           "inDictionary": true,
           "inData": true
         }
@@ -1595,7 +1633,8 @@
         "2025-09",
         "2025-12",
         "2026-03",
-        "2026-06"
+        "2026-06",
+        "2026-09"
       ],
       "tables": {
         "FS220R.txt": [
@@ -1616,14 +1655,15 @@
           "2025-09",
           "2025-12",
           "2026-03",
-          "2026-06"
+          "2026-06",
+          "2026-09"
         ]
       },
       "descriptions": [
         {
           "text": "Real Estate Loans reported in Account RL0047 that contractually refinance, reprice or mature within the next 5 years | Real Estate Loans reported in Account RL0047 that contractually refinance, reprice or mature within the next 5 years",
           "from": "2022-03",
-          "to": "2026-06",
+          "to": "2026-09",
           "inDictionary": true,
           "inData": true
         }
@@ -1648,7 +1688,8 @@
         "2025-09",
         "2025-12",
         "2026-03",
-        "2026-06"
+        "2026-06",
+        "2026-09"
       ],
       "tables": {
         "FS220R.txt": [
@@ -1669,14 +1710,15 @@
           "2025-09",
           "2025-12",
           "2026-03",
-          "2026-06"
+          "2026-06",
+          "2026-09"
         ]
       },
       "descriptions": [
         {
           "text": "Total 1- to 4-Family Residential Property and All Other Consumer Real Estate Loans/Lines of Credit - Amount of Loans Outstanding | Total 1- to 4-Family Residential Property and All Other Consumer Real Estate Loans/Lines of Credit - Amount of Loans Outstanding",
           "from": "2022-03",
-          "to": "2026-06",
+          "to": "2026-09",
           "inDictionary": true,
           "inData": true
         }
@@ -1718,7 +1760,8 @@
         "2025-09",
         "2025-12",
         "2026-03",
-        "2026-06"
+        "2026-06",
+        "2026-09"
       ],
       "tables": {
         "fs220L.txt": [
@@ -1758,7 +1801,8 @@
           "2025-09",
           "2025-12",
           "2026-03",
-          "2026-06"
+          "2026-06",
+          "2026-09"
         ]
       },
       "descriptions": [
@@ -1772,7 +1816,7 @@
         {
           "text": "Outstanding Balance of Commercial Other Government Guaranteed Loans | Outstanding Balance of Commercial Other Government Guaranteed Loans",
           "from": "2019-03",
-          "to": "2026-06",
+          "to": "2026-09",
           "inDictionary": true,
           "inData": true
         }
@@ -1814,7 +1858,8 @@
         "2025-09",
         "2025-12",
         "2026-03",
-        "2026-06"
+        "2026-06",
+        "2026-09"
       ],
       "tables": {
         "fs220L.txt": [
@@ -1854,7 +1899,8 @@
           "2025-09",
           "2025-12",
           "2026-03",
-          "2026-06"
+          "2026-06",
+          "2026-09"
         ]
       },
       "descriptions": [
@@ -1868,7 +1914,7 @@
         {
           "text": "Guaranteed Portion of Commercial Other Government Guaranteed Loans | Guaranteed Portion of Commercial Other Government Guaranteed Loans",
           "from": "2019-03",
-          "to": "2026-06",
+          "to": "2026-09",
           "inDictionary": true,
           "inData": true
         }
@@ -1910,7 +1956,8 @@
         "2025-09",
         "2025-12",
         "2026-03",
-        "2026-06"
+        "2026-06",
+        "2026-09"
       ],
       "tables": {
         "fs220L.txt": [
@@ -1950,7 +1997,8 @@
           "2025-09",
           "2025-12",
           "2026-03",
-          "2026-06"
+          "2026-06",
+          "2026-09"
         ]
       },
       "descriptions": [
@@ -1964,7 +2012,7 @@
         {
           "text": "Outstanding Balance of Commercial Small Business Administration Loans | Outstanding Balance of Commercial Small Business Administration Loans",
           "from": "2019-03",
-          "to": "2026-06",
+          "to": "2026-09",
           "inDictionary": true,
           "inData": true
         }
@@ -2006,7 +2054,8 @@
         "2025-09",
         "2025-12",
         "2026-03",
-        "2026-06"
+        "2026-06",
+        "2026-09"
       ],
       "tables": {
         "fs220L.txt": [
@@ -2046,7 +2095,8 @@
           "2025-09",
           "2025-12",
           "2026-03",
-          "2026-06"
+          "2026-06",
+          "2026-09"
         ]
       },
       "descriptions": [
@@ -2060,7 +2110,7 @@
         {
           "text": "Guaranteed Portion of Commercial Small Business Administration Loans | Guaranteed Portion of Commercial Small Business Administration Loans",
           "from": "2019-03",
-          "to": "2026-06",
+          "to": "2026-09",
           "inDictionary": true,
           "inData": true
         }
@@ -2102,7 +2152,8 @@
         "2025-09",
         "2025-12",
         "2026-03",
-        "2026-06"
+        "2026-06",
+        "2026-09"
       ],
       "tables": {
         "fs220.txt": [
@@ -2142,14 +2193,15 @@
           "2025-09",
           "2025-12",
           "2026-03",
-          "2026-06"
+          "2026-06",
+          "2026-09"
         ]
       },
       "descriptions": [
         {
           "text": "Number of current members (not number of accounts) | Report the number of credit union members. Report the actual number of members, not the number of accounts.",
           "from": "2017-12",
-          "to": "2026-06",
+          "to": "2026-09",
           "inDictionary": true,
           "inData": true
         }
@@ -2191,7 +2243,8 @@
         "2025-09",
         "2025-12",
         "2026-03",
-        "2026-06"
+        "2026-06",
+        "2026-09"
       ],
       "tables": {
         "fs220.txt": [
@@ -2231,14 +2284,15 @@
           "2025-09",
           "2025-12",
           "2026-03",
-          "2026-06"
+          "2026-06",
+          "2026-09"
         ]
       },
       "descriptions": [
         {
           "text": "Interest Rate of Unsecured Credit Card Loans | Rate of Unsecured Credit Card Loans amount.",
           "from": "2017-12",
-          "to": "2026-06",
+          "to": "2026-09",
           "inDictionary": true,
           "inData": true
         }
@@ -2280,7 +2334,8 @@
         "2025-09",
         "2025-12",
         "2026-03",
-        "2026-06"
+        "2026-06",
+        "2026-09"
       ],
       "tables": {
         "fs220.txt": [
@@ -2320,14 +2375,15 @@
           "2025-09",
           "2025-12",
           "2026-03",
-          "2026-06"
+          "2026-06",
+          "2026-09"
         ]
       },
       "descriptions": [
         {
           "text": "Interest Rate of New Vehicle Loans | Rate of New Vehicle Loans amount.",
           "from": "2017-12",
-          "to": "2026-06",
+          "to": "2026-09",
           "inDictionary": true,
           "inData": true
         }
@@ -2369,7 +2425,8 @@
         "2025-09",
         "2025-12",
         "2026-03",
-        "2026-06"
+        "2026-06",
+        "2026-09"
       ],
       "tables": {
         "fs220.txt": [
@@ -2409,14 +2466,15 @@
           "2025-09",
           "2025-12",
           "2026-03",
-          "2026-06"
+          "2026-06",
+          "2026-09"
         ]
       },
       "descriptions": [
         {
           "text": "Interest Rate of Used Vehicle Loans | Rate of Used Vehicle Loans amount.",
           "from": "2017-12",
-          "to": "2026-06",
+          "to": "2026-09",
           "inDictionary": true,
           "inData": true
         }
@@ -2458,7 +2516,8 @@
         "2025-09",
         "2025-12",
         "2026-03",
-        "2026-06"
+        "2026-06",
+        "2026-09"
       ],
       "tables": {
         "fs220L.txt": [
@@ -2498,14 +2557,15 @@
           "2025-09",
           "2025-12",
           "2026-03",
-          "2026-06"
+          "2026-06",
+          "2026-09"
         ]
       },
       "descriptions": [
         {
           "text": "Interest Rate of Total Loans/Lines of Credit Secured by 1st Lien 1-4 Family Residential Properties | Interest Rate of Total Loans/Lines of Credit Secured by 1st Lien 1-4 Family Residential Properties",
           "from": "2017-12",
-          "to": "2026-06",
+          "to": "2026-09",
           "inDictionary": true,
           "inData": true
         }
@@ -2547,7 +2607,8 @@
         "2025-09",
         "2025-12",
         "2026-03",
-        "2026-06"
+        "2026-06",
+        "2026-09"
       ],
       "tables": {
         "fs220.txt": [
@@ -2587,14 +2648,15 @@
           "2025-09",
           "2025-12",
           "2026-03",
-          "2026-06"
+          "2026-06",
+          "2026-09"
         ]
       },
       "descriptions": [
         {
           "text": "Interest Rate of All Other Unsecured Loans/Lines of Credit | Rate of All Other Unsecured Loans (other than credit cards) amount.",
           "from": "2017-12",
-          "to": "2026-06",
+          "to": "2026-09",
           "inDictionary": true,
           "inData": true
         }
@@ -2636,7 +2698,8 @@
         "2025-09",
         "2025-12",
         "2026-03",
-        "2026-06"
+        "2026-06",
+        "2026-09"
       ],
       "tables": {
         "fs220D.txt": [
@@ -2676,14 +2739,15 @@
           "2025-09",
           "2025-12",
           "2026-03",
-          "2026-06"
+          "2026-06",
+          "2026-09"
         ]
       },
       "descriptions": [
         {
           "text": "No Cost Share Drafts | No Cost Share Drafts",
           "from": "2017-12",
-          "to": "2026-06",
+          "to": "2026-09",
           "inDictionary": true,
           "inData": true
         }
@@ -2725,7 +2789,8 @@
         "2025-09",
         "2025-12",
         "2026-03",
-        "2026-06"
+        "2026-06",
+        "2026-09"
       ],
       "tables": {
         "fs220D.txt": [
@@ -2765,14 +2830,15 @@
           "2025-09",
           "2025-12",
           "2026-03",
-          "2026-06"
+          "2026-06",
+          "2026-09"
         ]
       },
       "descriptions": [
         {
           "text": "Bilingual Services | Bilingual Services",
           "from": "2017-12",
-          "to": "2026-06",
+          "to": "2026-09",
           "inDictionary": true,
           "inData": true
         }
@@ -2814,7 +2880,8 @@
         "2025-09",
         "2025-12",
         "2026-03",
-        "2026-06"
+        "2026-06",
+        "2026-09"
       ],
       "tables": {
         "fs220D.txt": [
@@ -2854,14 +2921,15 @@
           "2025-09",
           "2025-12",
           "2026-03",
-          "2026-06"
+          "2026-06",
+          "2026-09"
         ]
       },
       "descriptions": [
         {
           "text": "Credit Builder | Credit Builder",
           "from": "2017-12",
-          "to": "2026-06",
+          "to": "2026-09",
           "inDictionary": true,
           "inData": true
         }
@@ -2903,7 +2971,8 @@
         "2025-09",
         "2025-12",
         "2026-03",
-        "2026-06"
+        "2026-06",
+        "2026-09"
       ],
       "tables": {
         "fs220D.txt": [
@@ -2943,7 +3012,8 @@
           "2025-09",
           "2025-12",
           "2026-03",
-          "2026-06"
+          "2026-06",
+          "2026-09"
         ]
       },
       "descriptions": [
@@ -2957,9 +3027,73 @@
         {
           "text": "Payday Alternative Loans (PAL loans) (FCU Only) | Payday Alternative Loans (PALs I) (FCU Only)",
           "from": "2020-03",
-          "to": "2026-06",
+          "to": "2026-09",
           "inDictionary": true,
           "inData": true
+        }
+      ]
+    },
+    "ACCT_879D10": {
+      "quarters": [
+        "2020-03",
+        "2020-06",
+        "2020-09",
+        "2020-12",
+        "2021-03",
+        "2021-06",
+        "2021-09",
+        "2021-12",
+        "2022-03",
+        "2022-06",
+        "2022-09",
+        "2022-12",
+        "2023-03",
+        "2023-06",
+        "2023-09",
+        "2023-12",
+        "2024-03",
+        "2024-06",
+        "2024-09",
+        "2024-12",
+        "2025-03",
+        "2025-06",
+        "2025-09",
+        "2025-12",
+        "2026-03",
+        "2026-06",
+        "2026-09"
+      ],
+      "tables": {
+        "FS220D.txt": [
+          "2021-12",
+          "2022-03",
+          "2022-06",
+          "2022-09",
+          "2022-12",
+          "2023-03",
+          "2023-06",
+          "2023-09",
+          "2023-12",
+          "2024-03",
+          "2024-06",
+          "2024-09",
+          "2024-12",
+          "2025-03",
+          "2025-06",
+          "2025-09",
+          "2025-12",
+          "2026-03",
+          "2026-06",
+          "2026-09"
+        ]
+      },
+      "descriptions": [
+        {
+          "text": "PALs II (FCU Only) | PALs II (FCU Only)",
+          "from": "2020-03",
+          "to": "2026-09",
+          "inDictionary": true,
+          "inData": false
         }
       ]
     },
@@ -2975,7 +3109,8 @@
         "2025-09",
         "2025-12",
         "2026-03",
-        "2026-06"
+        "2026-06",
+        "2026-09"
       ],
       "tables": {
         "FS220D.txt": [
@@ -2989,14 +3124,15 @@
           "2025-09",
           "2025-12",
           "2026-03",
-          "2026-06"
+          "2026-06",
+          "2026-09"
         ]
       },
       "descriptions": [
         {
           "text": "Does the CU offer an ATM Network that is surcharge free? | Does the CU offer an ATM Network that is surcharge free?",
           "from": "2023-12",
-          "to": "2026-06",
+          "to": "2026-09",
           "inDictionary": true,
           "inData": true
         }
@@ -3038,7 +3174,8 @@
         "2025-09",
         "2025-12",
         "2026-03",
-        "2026-06"
+        "2026-06",
+        "2026-09"
       ],
       "tables": {
         "fs220.txt": [
@@ -3078,78 +3215,17 @@
           "2025-09",
           "2025-12",
           "2026-03",
-          "2026-06"
+          "2026-06",
+          "2026-09"
         ]
       },
       "descriptions": [
         {
           "text": "Amount of Real Estate Loans Outstanding that will contractually refinance, reprice or mature within the next 5 years and that are not reported in Sect 4, line 1.f. or 2.f. | Amount of Real Estate Loans Outstanding that will contractually refinance, reprice or mature within the next 5 years and that are not reported in Sect 4, line 1.f. or 2.f.",
           "from": "2017-12",
-          "to": "2026-06",
+          "to": "2026-09",
           "inDictionary": true,
           "inData": true
-        }
-      ]
-    },
-    "ACCT_879D10": {
-      "quarters": [
-        "2020-03",
-        "2020-06",
-        "2020-09",
-        "2020-12",
-        "2021-03",
-        "2021-06",
-        "2021-09",
-        "2021-12",
-        "2022-03",
-        "2022-06",
-        "2022-09",
-        "2022-12",
-        "2023-03",
-        "2023-06",
-        "2023-09",
-        "2023-12",
-        "2024-03",
-        "2024-06",
-        "2024-09",
-        "2024-12",
-        "2025-03",
-        "2025-06",
-        "2025-09",
-        "2025-12",
-        "2026-03",
-        "2026-06"
-      ],
-      "tables": {
-        "FS220D.txt": [
-          "2021-12",
-          "2022-03",
-          "2022-06",
-          "2022-09",
-          "2022-12",
-          "2023-03",
-          "2023-06",
-          "2023-09",
-          "2023-12",
-          "2024-03",
-          "2024-06",
-          "2024-09",
-          "2024-12",
-          "2025-03",
-          "2025-06",
-          "2025-09",
-          "2025-12",
-          "2026-03",
-          "2026-06"
-        ]
-      },
-      "descriptions": [
-        {
-          "text": "PALs II (FCU Only) | PALs II (FCU Only)",
-          "from": "2020-03",
-          "to": "2026-06",
-          "inDictionary": true,
-          "inData": false
         }
       ]
     }
